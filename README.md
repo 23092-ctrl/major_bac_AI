@@ -10,6 +10,8 @@ exercise as they would write it in their notebook. The app solves it step by ste
 bac expects it written, and **checks every result**. It also teaches each chapter, talks about
 the answer and sets mock exams. No internet, no account, no subscription.
 
+**Demo video (1:48):** https://youtu.be/707umEBpTjw · **Download the app:** [MajorBacAI 1.0.0 (APK)](https://github.com/23092-ctrl/major_bac_AI/releases/tag/v1.0.0)
+
 ## Why
 
 Many students in Mauritania prepare the bac with a phone, little or no mobile data, and no
