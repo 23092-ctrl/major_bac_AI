@@ -1,0 +1,139 @@
+# Phrasings of student questions, English. One per line: command | question.
+derive | Find the derivative of f(x) = {f}
+derive | Differentiate {f}
+derive | What is the derivative of {f}?
+derive | f(x) = {f}, compute f'(x)
+derive | how do I differentiate {f}
+study | Study the function f(x) = {f}
+study | Give the variation table of f(x) = {f}
+study | Full study of {f}: domain, limits, variations
+primitive | Find an antiderivative of {f}
+primitive | Integrate {f}
+primitive | What is a primitive of {f}?
+tangent | Equation of the tangent to the curve of {f} at x = {a}
+limit | Find the limit of {f} as x tends to {pw}
+limit | lim of {f} at {pw}
+limit | What is the limit of f(x) = {f} at {pw}?
+integral | Compute the integral of {f} from {a} to {b}
+integral | ∫ from {a} to {b} of {f} dx
+area | Area between the curve of {f} and the x-axis from x = {a} to x = {b}
+mean | Mean value of {f} on [{a}, {b}]
+solve | Solve in ℝ: {eq}
+solve | Solve {eq}
+solve | Find all real solutions of {eq}
+solvec | Solve in ℂ: {eq}
+solvec | Find the complex solutions of {eq}
+complex | Write {z} in trigonometric form
+complex | Modulus and argument of {z}
+transform | Nature of the transformation z' = {z}
+sequence | Study the sequence uₙ = {u}
+sequence | Limit of the sequence uₙ = {u}
+recur | u₀ = {u0} and uₙ₊₁ = {u}. Study the sequence.
+sum | Compute the sum of {u} for k from {a} to {b}
+ode | Solve the differential equation {eq}
+gcd | Find gcd({a}, {b})
+bezout | Find u and v with {a}u + {b}v = gcd({a}, {b})
+dioph | Solve in integers {a}x + {b}y = {c}
+powmod | Remainder of {a}^{n} divided by {m}
+congr | Solve {a}x ≡ {b} (mod {m})
+factor | Prime factorization of {n}
+comb | How many ways to choose {k} items among {n}?
+binom | X follows B({n}, {p}). Find P(X = {k})
+bayes | P(A) = {a}, P(B given A) = {b}, P(B given not A) = {c}. Find P(B) and P(A given B)
+fluct | Fluctuation interval for p = {p} and n = {n}
+confidence | Confidence interval for f = {p} with n = {n}
+system | Solve the system: {eq}
+matrix det | Determinant of the matrix {mat}
+matrix inv | Inverse of the matrix {mat}
+matrix eigen | Eigenvalues of {mat}
+matrix pow | Compute A^{n} for A = {mat}
+bary | Barycentre of the weighted points {pts}
+line | Equation of the line through {pts}
+conic | Nature of the curve {eq}
+affine | Nature of the map x' = {a}, y' = {b}
+plane | Equation of the plane through {pts}
+vectors | Dot and cross products of {pts}
+param | Study the parametric curve x(t) = {a}, y(t) = {b}
+derive | derivative of {f}
+derive | Let f(x) = {f}. Compute f'(x).
+derive | Show that f is differentiable and find f'(x) for f(x) = {f}
+derive | d/dx of {f}
+derive | Can you differentiate {f}?
+derive | I need the derivative of f(x)={f}
+study | Let f(x) = {f}. Study the variations of f.
+study | variation table of {f}
+study | Consider f(x) = {f}. 1) Domain 2) Limits 3) Variation table
+study | analyse the function {f}
+study | f(x) = {f}: increasing, decreasing, extrema
+primitive | antiderivative of {f}
+primitive | Find all antiderivatives of f(x) = {f}
+primitive | ∫ {f} dx
+primitive | Compute ∫{f}dx
+tangent | tangent at {a} to {f}
+tangent | Find the equation of the tangent line to y = {f} at the point with abscissa {a}
+limit | lim {f} as x→{pw}
+limit | Compute lim f(x) at {pw} where f(x) = {f}
+limit | Let f(x) = {f}. Find the limit of f at {pw}.
+limit | limit of {f} at {pw}
+integral | Evaluate ∫_{a}^{b} {f} dx
+integral | definite integral of {f} from {a} to {b}
+integral | Compute I = ∫ ({f}) dx between {a} and {b}
+area | area under the curve of {f} between {a} and {b}
+mean | average value of f(x) = {f} between {a} and {b}
+solve | solve {eq}
+solve | Find x such that {eq}
+solve | Determine the solution set of {eq}
+solve | Solve for real x: {eq}
+solvec | Solve over the complex numbers: {eq}
+solvec | complex roots of {eq}
+complex | exponential form of z = {z}
+complex | Find the modulus and an argument of {z}
+complex | Write {z} in algebraic then trigonometric form
+transform | Let f map M(z) to M'(z') with z' = {z}. Identify f.
+transform | z' = {z}: nature and characteristic elements
+sequence | Let uₙ = {u}. Study its monotonicity and its limit.
+sequence | Does the sequence uₙ = {u} converge?
+recur | Let u₀ = {u0} and uₙ₊₁ = {u} for all n. Find uₙ in terms of n.
+recur | recursive sequence u₀ = {u0}, uₙ₊₁ = {u}
+sum | Compute S = Σ from k = {a} to {b} of {u}
+sum | sum of the terms {u} for k = {a} up to {b}
+ode | Solve the differential equation (E): {eq}
+ode | Find all functions y solving {eq}
+gcd | gcd of {a} and {b}
+gcd | greatest common divisor of {a} and {b}
+gcd | Use the Euclidean algorithm on {a} and {b}
+bezout | Find integers (u, v) such that {a}u + {b}v = gcd({a}, {b})
+bezout | Bezout identity for {a} and {b}
+dioph | Solve in ℤ×ℤ: {a}x + {b}y = {c}
+dioph | Find all integer pairs (x, y) with {a}x + {b}y = {c}
+powmod | remainder of {a}^{n} mod {m}
+powmod | What is {a} to the power {n} modulo {m}?
+congr | Solve the congruence {a}x ≡ {b} mod {m}
+factor | Write {n} as a product of primes
+factor | Is {n} prime?
+comb | In how many ways can we choose {k} students out of {n}?
+comb | Compute C({n}, {k})
+comb | number of combinations of {k} out of {n}
+binom | X ~ B({n}, {p}), compute P(X = {k})
+binom | An experiment is repeated {n} times with success probability {p}. Probability of exactly {k} successes?
+bayes | We know P(A) = {a}, P_A(B) = {b} and P_Ā(B) = {c}. Compute P(B) then P_B(A).
+fluct | Asymptotic fluctuation interval at 95% for p = {p} and n = {n}
+fluct | In a sample of {n} people the observed frequency is {c} while p = {p}. Reject the hypothesis?
+confidence | Give a 95% confidence interval for the proportion, with f = {p} and n = {n}
+system | Solve the following system: {eq}
+system | Solve in ℝ²: {eq}
+matrix det | Compute det(A) with A = {mat}
+matrix det | det {mat}
+matrix inv | Is {mat} invertible? If so compute its inverse.
+matrix eigen | Find the eigenvalues and eigenvectors of A = {mat}
+matrix pow | A = {mat}, compute A to the power {n}
+bary | Find the coordinates of the barycentre G of {pts}
+line | Find a Cartesian equation of the line through {pts}
+conic | Give the nature and the characteristic elements of the curve (C): {eq}
+affine | Let f be defined by x' = {a} and y' = {b}. Find its nature.
+plane | Find a Cartesian equation of the plane through {pts}
+vectors | Compute u·v and u∧v for {pts}
+param | Sketch the curve x(t) = {a}, y(t) = {b}
+similarity | Find the direct similarity mapping the point of affix {a} to {b} and {c} to {n}
+similarity | Show there is a direct similarity taking A({a}) to A'({b}) and B({c}) to B'({n}). Characterize it.
+antisimilarity | Find the indirect isometry f with f({a}) = {b} and f({c}) = {n}

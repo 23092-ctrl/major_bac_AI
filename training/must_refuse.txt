@@ -1,0 +1,14 @@
+# Questions that must NOT get a ✓ answer (a wrong command once gave one). One per line:
+# lang|question. Checked by tools/check_students.py.
+ar|ما معنى الاستقراء في الفلسفة
+en|integrate 1/(x^2+1) from 0 to 1
+en|Question: Compute ∫ln x/xdx
+fr|binom 4 2 6
+fr|solve 2x+y-z=1
+fr|complex a+ib
+fr|area 1/x 2 5 from 2 to 5
+fr|Exercise 2: number of combinations of 3 out of 4
+ar|باك 2022: أعط مجال ثقة بمستوى 95% للنسبة علما أن f = 0.42 و n = 400
+fr|bonjour
+fr|qu'est-ce que la photosynthèse
+fr|Un acide faible a une concentration Ca = 0,01 mol/L. Calculer le pH.

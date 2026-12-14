@@ -1,0 +1,43 @@
+# BLIND set #2, written on Dec 13 2026 after the fixes driven by frozen_questions.txt, and
+# measured once as written. Never tune on it. Same format and checker as frozen_questions.txt:
+#   python3 tools/check_frozen.py training/blind_questions.txt
+fr|Résoudre dans R : 2x^2 + 3x - 2 = 0|-2 ; 1/2
+fr|Calculer la limite de (3x^2 + 1)/(x^2 - 5) en +∞|= 3
+fr|Déterminer une primitive de 3x^2 + 2x|x^3 + x^2
+fr|Calculer ∫ de 1 à e de 1/x dx|= 1
+fr|Calculer le PGCD de 252 et 198|= 18
+fr|Quel est le reste de la division de 5^30 par 6 ?|≡ 1 [6]
+fr|Résoudre dans Z/7Z : 5x ≡ 3 [7]|x ≡ 2 [7]
+fr|Résoudre z^2 - 4z + 13 = 0|2 - 3i ; 2 + 3i
+fr|Calculer le module de 5 + 12i|13
+fr|Résoudre e^(2x) = 7|ln(7)/2
+fr|Résoudre l'inéquation x^2 - 1 ≤ 0|[-1 ; 1]
+fr|Calculer f'(1) pour f(x) = x^3 - 2x|f'(1) = 1
+fr|Équation de la tangente à f(x) = ln(x) en x = 1|y = x - 1
+fr|Déterminer les asymptotes de f(x) = (3x - 1)/(x + 2)|x = -2
+fr|Une suite arithmétique de raison 5 a pour premier terme u0 = -3. Calculer u20|97
+fr|Soit u0 = 1 et un+1 = un/2. Calculer u4|1/16
+fr|La suite un = 3^n est-elle croissante ?|croissante
+fr|On lance 4 fois une pièce équilibrée. Probabilité d'obtenir exactement 2 faces|3/8
+fr|Une urne contient 6 boules vertes et 4 boules jaunes. On tire simultanément 3 boules. Probabilité d'obtenir 2 vertes|1/2
+fr|Calculer C(10, 4)|210
+fr|Calculer 7!|5040
+fr|Calculer la moyenne et la variance de la série 2, 4, 6, 8|x̄ = 5
+fr|Résoudre y' + 2y = 0 avec y(0) = 5|5e^(-2x)
+fr|Résoudre le système 3x + 2y = 12 et x - y = -1|x = 2, y = 3
+fr|Calculer le déterminant de [1 3 ; 2 5]|= -1
+ar|حل المعادلة x^2 - 9 = 0|-3 ; 3
+ar|احسب مشتقة الدالة f(x) = x^2 + 5x|2x + 5
+ar|احسب نهاية (2x + 1)/(x - 1) عندما يؤول x إلى +∞|= 2
+ar|احسب القاسم المشترك الأكبر للعددين 60 و 45|= 15
+ar|احسب 6!|720
+en|Find the remainder of 4^25 divided by 3|≡ 1 [3]
+en|Solve ln(x) = 0|{1}
+en|Find the limit of (e^x - 1)/x as x approaches 0|= 1
+fr|Un ressort de raideur 40 N/m porte une masse de 400 g. Calculer la période propre|0,628
+fr|Calculer l'énergie cinétique d'un corps de masse 4 kg ayant une vitesse de 5 m/s|50 J
+fr|Un condensateur de capacité 2 µF est chargé sous une tension de 10 V. Calculer l'énergie stockée|10⁻⁴ J
+fr|Calculer le pH d'une solution d'acide nitrique de concentration 0,001 mol/L|pH ≈ 3
+fr|La demi-vie du cobalt 60 est 5,3 ans. Quelle fraction reste après 10,6 ans ?|0,25
+ar|احسب دور نواس بسيط طوله 1 m|2,01
+en|A wave has a frequency of 100 Hz and a wavelength of 3,4 m. Find its speed|340

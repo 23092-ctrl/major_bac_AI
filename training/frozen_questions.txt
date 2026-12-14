@@ -1,0 +1,50 @@
+# FROZEN measurement set, written on Dec 13 2026 before the gaps it reveals were worked on.
+# Never tune rules, router or model on these questions: they measure, they do not train.
+# `lang|question|expected text in a correct answer`. tools/check_frozen.py sorts each answer
+# into correct ✓, WRONG ✓ (a verified answer to something else: the failure that matters),
+# answered without ✓, or refused.
+fr|Résoudre x^2 - 7x + 10 = 0|2 ; 5
+fr|Calculer la limite de (x^2 - 9)/(x - 3) quand x tend vers 3|= 6
+fr|Calculer l'intégrale de 0 à 2 de 3x^2 dx|= 8
+fr|Calculer le PGCD de 120 et 84|= 12
+fr|Quel est le reste de la division euclidienne de 3^20 par 7 ?|≡ 2 [7]
+ar|حل المعادلة 3x - 5 = 10|{5}
+ar|احسب نهاية (x^2 - 4)/(x - 2) عندما يؤول x إلى 2|= 4
+ar|احسب القاسم المشترك الأكبر للعددين 48 و 18|= 6
+en|Solve 2x^2 - 8 = 0|-2 ; 2
+en|Find the derivative of x^4 - 2x|4x^3 - 2
+fr|On lance 5 fois une pièce équilibrée. Probabilité d'obtenir exactement 3 piles|5/16
+fr|Une urne contient 5 boules rouges et 3 boules noires. On tire simultanément 2 boules. Probabilité d'obtenir 2 rouges|5/14
+fr|Calculer C(7, 3)|35
+fr|Résoudre z^2 + 4 = 0 dans C|2i
+fr|Calculer le module de 6 - 8i|10
+fr|Résoudre ln(x) = 2|e^2
+fr|Résoudre e^x = 5|ln(5)
+fr|Résoudre l'inéquation 2x + 1 > 7|]3 ; +∞[
+fr|Équation de la tangente à la courbe de f(x) = x^3 au point d'abscisse 1|y = 3x - 2
+fr|Une suite arithmétique a pour premier terme u0 = 5 et raison 3. Calculer u10|35
+fr|Une suite géométrique a pour premier terme u0 = 2 et raison 3. Calculer u4|162
+fr|Résoudre le système 2x + y = 7 et x - y = 2|x = 3, y = 1
+fr|Calculer le déterminant de la matrice [3 2 ; 1 4]|= 10
+fr|Résoudre l'équation différentielle y' = -3y avec y(0) = 2|2e^(-3x)
+fr|Un ressort de raideur 100 N/m porte une masse de 1 kg. Calculer la période propre|0,628
+fr|Calculer l'énergie cinétique d'une voiture de masse 1000 kg roulant à 20 m/s|2×10⁵ J
+fr|Un condensateur de 100 µF est chargé à travers une résistance de 10 kΩ. Calculer la constante de temps|1 s
+fr|Une onde de longueur d'onde 0,5 m se propage à 340 m/s. Calculer sa fréquence|680 Hz
+ar|احسب طاقة فوتون طول موجته 400 nm|4,97×10⁻¹⁹ J
+fr|Calculer le pH d'une solution d'acide chlorhydrique de concentration 0,01 mol/L|pH ≈ 2
+fr|Calculer le pH d'une solution d'hydroxyde de sodium de concentration 0,001 mol/L|pH ≈ 11
+en|A body falls freely from a height of 45 m. Find its speed when it hits the ground|29.7
+fr|La demi-vie du carbone 14 est 5730 ans. Quelle fraction reste après 11460 ans ?|0,25
+fr|Calculer la période d'un pendule simple de longueur 2,5 m|3,17 s
+fr|Calculer 6!|720
+fr|Calculer la moyenne de la série 4, 8, 10, 14|9
+fr|Calculer la probabilité de A sachant B si P(A∩B) = 0,3 et P(B) = 0,6|1/2
+fr|Une urne contient 2 boules blanches et 3 noires. On tire successivement avec remise 2 boules. Probabilité d'obtenir 2 blanches|4/25
+fr|Soit f(x) = x^2 - 3x. Calculer f'(4)|5
+ar|احسب احتمال الحصول على الرقم 3 عند رمي نرد مرة واحدة|1/6
+fr|Déterminer les asymptotes de f(x) = (x + 2)/(x - 1)|x = 1
+fr|La suite Un = 2n + 3 est-elle croissante ?|croissante
+fr|Calculer la somme des entiers de 1 à 50|1275
+ar|احسب سرعة جسم يسقط سقوطا حرا من ارتفاع 5 m|9,9
+en|Find the remainder of 2^15 divided by 9|≡ 8 [9]

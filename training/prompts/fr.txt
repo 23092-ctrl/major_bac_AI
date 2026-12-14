@@ -1,0 +1,211 @@
+# Phrasings of student questions, French. One per line: command | question.
+# Placeholders: {f} function, {eq} equation or inequality, {z} complex, {pw} point in words,
+# {a} {b} {c} {n} {k} {m} {p} numbers, {pts} points, {mat} matrix, {u} sequence, {u0} first term.
+derive | Calcule la dérivée de f(x) = {f}
+derive | Dérive {f}
+derive | Quelle est la dérivée de {f} ?
+derive | f(x) = {f}, calculer f'(x)
+derive | Comment on dérive {f} ?
+derive | Donne-moi f'(x) pour f(x) = {f}
+derive | je bloque sur la dérivée de {f}
+study | Étudier la fonction f(x) = {f}
+study | Fais l'étude complète de {f}
+study | Dresse le tableau de variations de f(x) = {f}
+study | Étude de la fonction {f} : domaine, limites, variations
+study | Quelles sont les variations de {f} ?
+primitive | Trouve une primitive de {f}
+primitive | Calculer une primitive de f(x) = {f}
+primitive | Primitive de {f} stp
+primitive | Comment intégrer {f} ?
+tangent | Équation de la tangente à la courbe de {f} au point d'abscisse {a}
+tangent | Tangente à f(x) = {f} en x = {a}
+limit | Calcule la limite de {f} quand x tend vers {pw}
+limit | lim de {f} en {pw}
+limit | Quelle est la limite de f(x) = {f} en {pw} ?
+limit | Limite en {pw} de {f}
+integral | Calcule l'intégrale de {a} à {b} de {f}
+integral | ∫ de {a} à {b} de {f} dx
+integral | Calculer I = intégrale de {f} entre {a} et {b}
+area | Calcule l'aire entre la courbe de {f} et l'axe des abscisses de {a} à {b}
+area | Aire du domaine limité par la courbe de {f}, l'axe (Ox) et les droites x = {a} et x = {b}
+mean | Valeur moyenne de {f} sur [{a} ; {b}]
+solve | Résoudre dans ℝ : {eq}
+solve | Résous {eq}
+solve | Résoudre l'équation {eq}
+solve | Trouve les solutions de {eq}
+solve | Résoudre l'inéquation {eq}
+solvec | Résoudre dans ℂ l'équation {eq}
+solvec | Résous dans C : {eq}
+complex | Mettre {z} sous forme trigonométrique
+complex | Module et argument de {z}
+complex | Forme exponentielle de {z}
+complex | Écrire z = {z} sous forme algébrique
+transform | Nature de la transformation z' = {z}
+transform | Quelle est la nature de l'application qui à z associe {z} ?
+sequence | Étudier la suite uₙ = {u}
+sequence | Limite de la suite uₙ = {u}
+sequence | La suite uₙ = {u} est-elle croissante ?
+recur | u₀ = {u0} et uₙ₊₁ = {u}. Étudier la suite.
+recur | Soit la suite définie par u₀ = {u0}, uₙ₊₁ = {u}. Exprimer uₙ en fonction de n.
+sum | Calculer la somme des {u} pour k allant de {a} à {b}
+sum | S = somme de k = {a} à {b} de {u}
+ode | Résoudre l'équation différentielle {eq}
+ode | Résous {eq}
+gcd | Calculer PGCD({a} ; {b})
+gcd | PGCD de {a} et {b} par l'algorithme d'Euclide
+bezout | Trouver u et v tels que {a}u + {b}v = PGCD({a} ; {b})
+bezout | Identité de Bézout pour {a} et {b}
+dioph | Résoudre dans ℤ² l'équation {a}x + {b}y = {c}
+powmod | Reste de la division euclidienne de {a}^{n} par {m}
+powmod | Calculer {a}^{n} modulo {m}
+congr | Résoudre {a}x ≡ {b} [{m}]
+factor | Décomposer {n} en facteurs premiers
+factor | {n} est-il premier ?
+comb | Combien de façons de choisir {k} éléments parmi {n} ?
+comb | Calculer C({n} ; {k})
+binom | X suit la loi binomiale B({n} ; {p}). Calculer P(X = {k})
+binom | On répète {n} fois une épreuve de probabilité de succès {p}. Probabilité d'avoir exactement {k} succès ?
+bayes | P(A) = {a}, P(B sachant A) = {b}, P(B sachant non A) = {c}. Calculer P(B) et P(A sachant B)
+fluct | Intervalle de fluctuation pour p = {p} et n = {n}
+fluct | Dans un échantillon de taille {n}, on observe f = {c}. La proportion annoncée est {p}. Est-ce conforme ?
+confidence | Intervalle de confiance pour f = {p} sur un échantillon de {n}
+system | Résoudre le système : {eq}
+matrix det | Calculer le déterminant de la matrice {mat}
+matrix inv | Calculer l'inverse de la matrice A = {mat}
+matrix eigen | Valeurs propres de la matrice {mat}
+matrix pow | Calculer A^{n} pour A = {mat}
+bary | Barycentre des points pondérés {pts}
+line | Équation de la droite passant par {pts}
+conic | Nature de la courbe d'équation {eq}
+conic | Déterminer les éléments de la conique {eq}
+affine | Nature de l'application x' = {a}, y' = {b}
+plane | Équation du plan passant par {pts}
+vectors | Produit scalaire et produit vectoriel de {pts}
+param | Étudier la courbe paramétrée x(t) = {a}, y(t) = {b}
+derive | dérivée de {f}
+derive | f'(x) si f(x) = {f}
+derive | Soit f la fonction définie par f(x) = {f}. Calculer f'(x).
+derive | On considère f(x) = {f}. Montrer que f est dérivable et calculer sa dérivée.
+derive | calcul de dérivée : {f}
+derive | Peux-tu dériver {f} ?
+derive | Je veux la dérivée de f(x)={f}
+derive | Déterminer la fonction dérivée de {f}
+derive | dériver f(x) = {f} en détaillant
+derive | c'est quoi la dérivée de {f}
+study | Soit f(x) = {f}. Étudier les variations de f.
+study | étudie {f}
+study | Variations de f(x) = {f} et tableau de variation
+study | On considère la fonction f définie par f(x) = {f}. 1) Déterminer le domaine. 2) Calculer les limites. 3) Dresser le tableau de variations.
+study | tableau de variation de {f}
+study | f(x) = {f} : sens de variation et extremums
+study | Étudier et représenter f(x) = {f}
+study | fais moi l'étude de f(x)={f}
+primitive | primitive {f}
+primitive | Déterminer les primitives de f(x) = {f}
+primitive | Soit f(x) = {f}. Trouver une primitive F de f.
+primitive | ∫ {f} dx
+primitive | Calcule ∫{f}dx
+primitive | intégrer {f}
+primitive | Une primitive de f : x ↦ {f}
+tangent | tangente en {a} de {f}
+tangent | Déterminer une équation de la tangente T à la courbe de f(x) = {f} au point d'abscisse {a}
+tangent | Écrire l'équation de la tangente à Cf en x = {a}, f(x) = {f}
+tangent | Tangente au point d'abscisse {a} pour f(x) = {f}
+limit | lim {f} x→{pw}
+limit | Calculer lim f(x) en {pw} avec f(x) = {f}
+limit | Soit f(x) = {f}. Déterminer la limite de f en {pw}.
+limit | limite de {f} en {pw}
+limit | Que vaut la limite de {f} lorsque x tend vers {pw} ?
+limit | Étudier la limite de f(x) = {f} au voisinage de {pw}
+integral | Calculer ∫_{a}^{b} {f} dx
+integral | intégrale de {a} à {b} de {f}
+integral | Calculer l'intégrale I = ∫ de {a} à {b} ({f}) dx
+integral | Évaluer l'intégrale de {f} sur [{a} ; {b}]
+area | aire sous la courbe de {f} entre {a} et {b}
+area | Calculer en unités d'aire l'aire comprise entre Cf, l'axe des abscisses, x = {a} et x = {b}, avec f(x) = {f}
+mean | Calculer la valeur moyenne de f(x) = {f} entre {a} et {b}
+mean | moyenne de {f} sur l'intervalle [{a};{b}]
+solve | résoudre {eq}
+solve | Résoudre dans R l'équation {eq}
+solve | Trouver x tel que {eq}
+solve | Résoudre dans ℝ : {eq} (on précisera l'ensemble des solutions)
+solve | Déterminer l'ensemble des solutions de {eq}
+solve | {eq}, résoudre
+solve | Résolvez dans l'ensemble des réels {eq}
+solvec | Résoudre dans l'ensemble des nombres complexes l'équation {eq}
+solvec | résoudre dans C {eq}
+solvec | Trouver les racines complexes de {eq}
+solvec | Résous l'équation {eq} dans ℂ
+complex | forme exponentielle de z = {z}
+complex | Déterminer le module et un argument de {z}
+complex | Écrire {z} sous forme algébrique puis trigonométrique
+complex | z = {z}. Calculer |z| et arg(z).
+complex | Mettre le nombre complexe {z} sous forme exponentielle
+transform | Soit f l'application du plan qui à M(z) associe M'(z') avec z' = {z}. Préciser la nature de f.
+transform | z' = {z} : nature et éléments caractéristiques
+transform | Caractériser la transformation complexe z ↦ {z}
+sequence | Soit (uₙ) la suite définie par uₙ = {u}. Étudier sa monotonie et sa limite.
+sequence | uₙ = {u}, la suite converge-t-elle ?
+sequence | sens de variation de la suite uₙ = {u}
+recur | Soit (uₙ) définie par u₀ = {u0} et pour tout n, uₙ₊₁ = {u}. Déterminer l'expression de uₙ.
+recur | suite récurrente u₀ = {u0}, uₙ₊₁ = {u}
+recur | On pose u₀ = {u0} et uₙ₊₁ = {u}. Montrer que la suite vₙ = uₙ - l est géométrique.
+sum | Calculer S = Σ de k = {a} à {b} de {u}
+sum | somme des termes {u} de k = {a} jusqu'à {b}
+ode | Résoudre l'équation différentielle (E) : {eq}
+ode | Trouver toutes les fonctions y solutions de {eq}
+ode | équa diff {eq}
+gcd | pgcd de {a} et {b}
+gcd | Déterminer le PGCD de {a} et {b}
+gcd | Calculer le plus grand commun diviseur de {a} et {b}
+bezout | Déterminer un couple (u ; v) d'entiers tel que {a}u + {b}v = PGCD({a} ; {b})
+bezout | bezout {a} et {b}
+dioph | Résoudre dans Z×Z : {a}x + {b}y = {c}
+dioph | Trouver tous les couples d'entiers (x ; y) tels que {a}x + {b}y = {c}
+powmod | Déterminer le reste de {a}^{n} modulo {m}
+powmod | Quel est le reste de la division de {a} puissance {n} par {m} ?
+powmod | {a}^{n} ≡ ? [{m}]
+congr | Résoudre dans ℤ la congruence {a}x ≡ {b} modulo {m}
+congr | trouver x tel que {a}x ≡ {b} [{m}]
+factor | Donner la décomposition en produit de facteurs premiers de {n}
+factor | Nombre de diviseurs de {n}
+comb | De combien de manières peut-on choisir {k} élèves parmi {n} ?
+comb | nombre de combinaisons de {k} parmi {n}
+comb | Combien de sous-ensembles à {k} éléments a un ensemble à {n} éléments ?
+binom | Une urne… on effectue {n} tirages avec remise, la probabilité de succès est {p}. Calculer P(X = {k}).
+binom | loi binomiale de paramètres n = {n} et p = {p}, probabilité de {k} succès
+binom | X ~ B({n} ; {p}), calculer P(X={k})
+bayes | On sait que P(A) = {a}, P_A(B) = {b} et P_Ā(B) = {c}. Calculer P(B) puis P_B(A).
+bayes | formule des probabilités totales avec P(A) = {a}, P(B|A) = {b}, P(B|Ā) = {c}
+fluct | Déterminer l'intervalle de fluctuation asymptotique au seuil de 95 % pour p = {p} et n = {n}
+fluct | Sur un échantillon de {n} personnes on a observé une fréquence de {c} alors que p = {p}. Peut-on rejeter l'hypothèse ?
+confidence | Donner un intervalle de confiance au niveau 95 % de la proportion, sachant f = {p} et n = {n}
+confidence | estimation par intervalle de confiance, f = {p}, n = {n}
+system | Résoudre le système suivant : {eq}
+system | Résoudre dans ℝ² le système {eq}
+system | système {eq}
+matrix det | det {mat}
+matrix det | Calculer det(A) avec A = {mat}
+matrix inv | La matrice {mat} est-elle inversible ? Si oui calculer son inverse.
+matrix inv | inverse de {mat}
+matrix eigen | Déterminer les valeurs propres et les vecteurs propres de A = {mat}
+matrix pow | A = {mat}, calculer A puissance {n}
+matrix pow | Soit A = {mat}. Exprimer A^{n} pour tout entier n.
+bary | Déterminer les coordonnées du barycentre G de {pts}
+bary | barycentre de {pts}
+line | Déterminer une équation cartésienne de la droite passant par {pts}
+line | droite par {pts}
+conic | Préciser la nature et les éléments caractéristiques de la courbe (C) : {eq}
+conic | Quelle est la nature de la conique d'équation {eq} ?
+affine | Soit f l'application du plan définie par x' = {a} et y' = {b}. Déterminer sa nature.
+affine | application affine x' = {a} ; y' = {b}
+plane | Déterminer une équation cartésienne du plan passant par {pts}
+plane | plan contenant {pts}
+vectors | Calculer u·v et u∧v pour {pts}
+param | Construire la courbe définie par x(t) = {a} et y(t) = {b}
+param | Tableau de variations conjoint de x(t) = {a} et y(t) = {b}
+similarity | Déterminer la similitude directe s qui transforme le point d'affixe {a} en {b} et le point d'affixe {c} en {n}
+similarity | Montrer qu'il existe une similitude directe transformant A({a}) en A'({b}) et B({c}) en B'({n}). La caractériser.
+similarity | Caractériser la rotation qui envoie {a} sur {b} et {c} sur {n}
+antisimilarity | Déterminer l'antidéplacement f tel que f({a}) = {b} et f({c}) = {n}
+antisimilarity | Montrer qu'il existe une similitude indirecte qui transforme A({a}) en A'({b}) et B({c}) en B'({n})

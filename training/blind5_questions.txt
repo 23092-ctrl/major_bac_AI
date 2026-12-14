@@ -1,0 +1,52 @@
+# BLIND set #5, written on Dec 14 2026 before looking at what the engine supports. Measured
+# once, never tuned on:   python3 tools/check_frozen.py training/blind5_questions.txt
+fr|Calculer la limite de (e^x - 1)/x quand x tend vers 0|1
+fr|Déterminer la dérivée de f(x) = ln(x^2 + 1)|2x/(x^2 + 1) ~ 2x / (x^2 + 1)
+fr|Résoudre l'inéquation 2x - 5 > 3|4
+fr|Calculer l'intégrale de 1 à e de 1/x dx|= 1
+fr|Soit la suite u_n = 3n - 2. Calculer u_10|28
+fr|Soit (u_n) une suite géométrique de raison 2 et de premier terme u_0 = 3. Calculer u_5|96
+fr|Calculer la somme 1 + 2 + ... + 100|5050
+fr|Combien de façons de choisir 3 élèves parmi 10 ?|120
+fr|On lance 4 fois une pièce équilibrée. Quelle est la probabilité d'obtenir exactement 2 piles ?|3/8 ~ 0,375
+fr|PGCD de 84 et 126|42
+fr|Reste de la division euclidienne de 2^10 par 7|2
+fr|Résoudre dans Z : 3x ≡ 2 [7]|3
+fr|Donner la forme exponentielle de z = 1 - i√3|-π/3
+fr|Résoudre dans C : z^2 = -9|3i
+fr|Primitive de f(x) = 3x^2 + 2x|x^3 + x^2
+fr|Dériver f(x) = x e^(-x)|(1 - x)e^(-x) ~ (1 - x)·e^(-x) ~ (-x + 1)·e^(-x) ~ e^(-x) - x·e^(-x)
+fr|Étudier les variations de f(x) = x^3 - 3x|-1
+fr|Déterminer les asymptotes de f(x) = (2x+1)/(x-3)|x = 3
+fr|Équation de la tangente à la courbe de f(x) = x^2 au point d'abscisse 1|y = 2x - 1
+fr|Résoudre le système x + y = 5 et x - y = 1|3
+fr|Calcule 7!|5040
+fr|Calculer la moyenne de la série 12, 15, 9, 14|12,5
+fr|Calculer le module de z = -3 + 4i|5
+fr|Résoudre dans R : e^(2x) - 3e^x + 2 = 0|ln(2) ~ ln 2 ~ 0,693
+ar|حل المعادلة x^2 - 5x + 6 = 0|2 ; 3
+ar|احسب مشتقة الدالة f(x) = x^3 - 2x|3x^2 - 2
+ar|احسب نهاية (2x+1)/(x-1) عندما يؤول x إلى +∞|2
+ar|احسب التكامل من 0 إلى 2 للدالة 2x|4
+ar|متتالية حسابية حدها الأول u_1 = 5 وأساسها 3، احسب u_10|32
+ar|احسب القاسم المشترك الأكبر للعددين 48 و 180|12
+ar|نرمي قطعة نقدية متوازنة 3 مرات، ما احتمال الحصول على الوجه مرتين بالضبط؟|3/8 ~ 0,375
+ar|جسم كتلته 2 kg يسقط سقوطا حرا من ارتفاع 20 m، احسب سرعته عند وصوله إلى الأرض (g = 10 m/s²)|20 m/s
+ar|احسب الطاقة الحركية لجسم كتلته 4 kg وسرعته 3 m/s|18 J
+fr|Un condensateur de capacité 10 µF se charge à travers une résistance de 1 kΩ. Calculer la constante de temps.|0,01 s ~ 10 ms
+fr|Calculer la période d'un pendule simple de longueur 1 m (g = 9,8 m/s²)|2,0 s ~ 2,01 s ~ 2 s
+fr|Un ressort de raideur 50 N/m est comprimé de 10 cm. Calculer son énergie potentielle élastique.|0,25 J
+fr|Une solution a une concentration en ions H3O+ de 10^-3 mol/L. Calculer son pH.|= 3 ~ ≈ 3
+fr|Calculer l'énergie d'un photon de longueur d'onde 600 nm.|3,3
+fr|Un mobile part du repos avec une accélération de 2 m/s². Quelle distance parcourt-il en 5 s ?|25 m
+fr|Une bobine d'inductance 0,1 H est parcourue par un courant de 2 A. Calculer l'énergie emmagasinée.|0,2 J
+fr|La demi-vie de l'iode 131 est de 8 jours. Quelle fraction d'un échantillon reste-t-il après 24 jours ?|0,125 ~ 1/8
+fr|Une onde de fréquence 50 Hz se propage à 340 m/s. Calculer sa longueur d'onde.|6,8 m
+fr|Deux résistances de 6 Ω et 3 Ω sont montées en parallèle. Résistance équivalente ?|2 Ω
+fr|Une bille est lancée horizontalement à 10 m/s d'une hauteur de 5 m (g = 10 m/s²). Durée de la chute ?|1 s
+en|Solve 2x^2 + 3x - 2 = 0|-2
+en|Find the derivative of sin(2x)|2cos(2x) ~ 2·cos(2x)
+en|What is the integral of cos(x) from 0 to pi/2?|= 1
+en|A 3 kg mass moves at 4 m/s. What is its kinetic energy?|24 J
+en|Two balls are drawn at once from a bag with 4 red and 6 blue balls. What is the probability that both are red?|2/15
+en|What is 15 % of 240?|36

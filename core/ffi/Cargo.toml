@@ -1,0 +1,13 @@
+[package]
+name = "majorbac"
+version = "0.1.0"
+edition = "2024"
+description = "C ABI for the MajorBacAI app: the math engine and the tutor model in one library."
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+mathe = { path = "../mathe" }
+tutor = { path = "../tutor" }

@@ -1,0 +1,83 @@
+# Questions written as a student would (spelling, no accents, units in the text), with the
+# expected answer: `lang|question|expected text in the answer`. Checked by
+# tools/check_students.py through the whole pipeline (rules, engine, model).
+fr|un ressort de raideur k=20 N/m porte une masse m=200g calculer la periode propre|0,628 s
+fr|calculer la période d'un pendule simple de longueur l = 1 m|2,01 s
+fr|une voiture de masse 1 t roule a 72 km/h calculer son energie cinetique|2×10⁵ J
+fr|calculer la longueur d'onde d'une onde de periode 2 ms et de célérité 340 m/s|0,68 m
+fr|fentes de young a=0,5mm D=1m lambda=600nm calculer l'interfrange|0,0012 m
+fr|energie d'un photon de longueur d'onde 600 nm|3,31×10⁻¹⁹ J
+fr|demi vie du radon 3,8 jours calculer la constante radioactive|2,11×10⁻⁶
+fr|pH d'une solution de HCl de concentration 0,01 mol/L|pH ≈ 2
+fr|on dose Va=20mL d'acide par une base Cb=0,1 mol/L, VbE=12 mL calculer Ca|0,06 mol/L
+fr|quantité de matière dans 9 g d'eau M=18 g/mol|0,5 mol
+fr|condensateur C=2µF chargé sous 12 V calculer l'energie|1,44×10⁻⁴ J
+fr|L=0,1 H et C=10 µF calculer la periode propre du circuit LC|0,00628 s
+fr|un projectile lancé avec v0=20 m/s sous 45° calculer la portée|40,8 m
+fr|un electron v=2.10^6 m/s B=1mT calculer le rayon|0,0114 m
+fr|tige l=10cm v=2m/s B=0,5T calculer la fem|0,1 V
+fr|travail d'extraction 2,3 eV frequence 1e15 Hz energie cinetique max|2,94×10⁻¹⁹ J
+fr|un proton de vitesse 1e5 m/s dans B = 0,1 T, rayon de la trajectoire ?|0,0104 m
+ar|احسب الدور الذاتي لنواس مرن كتلته 200 g وصلابته 20 N/m|0,628 s
+ar|احسب طاقة فوتون طول موجته 600 nm|3,31×10⁻¹⁹ J
+ar|احسب pH محلول حمض تركيزه 0,01 mol/L|pH ≈ 2
+ar|موجة سرعتها 340 m/s ودورها 2 ms احسب طول الموجة|0,68 m
+fr|croisement Aa x Aa|[A] : 3/4 ; [a] : 1/4
+fr|croiser AaBb avec aabb|[ab] : 1/4
+fr|resultat du croisement X^A X^a x X^a Y|[a] mâle : 1/4
+ar|التزاوج AaBb x AaBb|[ab] : 1/16
+fr|AB//ab x ab//ab|[AB] : 1/2 ; [ab] : 1/2
+ar|توفي عن زوجة وبنتين وأب وترك 240000 أوقية. الفروض: الثمن للزوجة و2/3 للبنتين و1/6 للأب والباقي للأب تعصيبا|الزوجة 1/8 = 30000
+ar|توفيت عن زوج وأم وشقيقتين وتركت 460000. الفروض النصف للزوج والسدس للأم والثلثان للشقيقتين|الزوج 3/8 = 172500
+ar|كم صاعا في 3 أوسق|180 صاع
+ar|حول 5 أوسق الى كلغ|750 kg
+ar|كم درهما في 14 مثقالا|20 درهم
+fr|combien de kg dans 2 wasq|300 kg
+ar|الفرسخ ثلاثة أميال والميل أربعة آلاف ذراع. كم ذراعا في فرسخين|24000 ذراع
+ar|حل المتراجحة 2x-3>5|]4 ; +∞[
+ar|حل المعادلة x² - x - 6 = 0|{-2 ; 3}
+ar|ادرس الدالة f(x) = x² - 4x + 3|-1
+ar|احسب نهاية (2x+1)/(x-3) عند +∞|= 2
+ar|حل المعادلة ln(x) = 2|e^2
+ar|احسب u10 لمتتالية حسابية أساسها 3 وحدها الأول 2|u₁₀ = 32
+fr|suite arithmetique de raison 3 et u0=2 calculer u10|u₁₀ = 32
+fr|(un) suite géométrique de raison q = 1/2 et u1 = 8, calculer u4|u₄ = 1
+en|geometric sequence with ratio 2 and first term 3, find u5|u₅ = 96
+fr|suite arithmétique de raison -2, u0 = 5. Calculer u7|u₇ = -9
+fr|x+2=5 resoudre dans R|S = {3}
+fr|X plus 2 egale 5|S = {3}
+fr|calculer le pgcd de 84 et 36|= 12
+fr|decomposer 360 en facteurs premiers|2^3 × 3^2 × 5
+fr|combien de comites de 3 parmi 10 : C(10,3)|= 120
+fr|Soit f(x) = ln(x)/x, calculer lim x->+inf de f(x)|= 0
+fr|Exercice n° 1 : PGCD de 84 et 36|= 12
+fr|Exo N°2 : decomposer 360|2^3 × 3^2 × 5
+ar|تمرين رقم 3: هل 97 عدد أولي؟|97 = 97
+fr|calculer lim x->2 de (x^2-4)/(x-2)|= 4
+ar|حل المعادلة ٢x+٣=٧|S = {2}
+fr|résoudre le système x+y+z=6 ; x-y+z=2 ; 2x+y-z=1|x = 1, y = 2, z = 3
+fr|résoudre le système 2x+y=5 et x-y=1|x = 2, y = 1
+fr|calculer ∫₀¹ x e^x dx|= 1
+fr|calculer ∫_{1}^{e} ln(x) dx|= 1
+fr|aire entre la courbe de f(x)=x^2 et l'axe des abscisses entre 0 et 3|A = 9
+fr|étudier la fonction f(x)=x e^{-x}|1/e
+fr|f(x)=x^2+1 calculer f(3)|f(3) = 10
+ar|لتكن f(x) = 2x - 1 احسب f(4)|f(4) = 7
+fr|on lance 3 fois une pièce, probabilité d'obtenir exactement 2 piles|3/8
+fr|une urne contient 3 boules rouges et 5 noires on tire 2 boules simultanément probabilité d'avoir 2 rouges|3/28
+fr|un sac contient 4 boules blanches et 6 boules noires. On tire simultanément 3 boules. Quelle est la probabilité d'obtenir exactement une boule blanche ?|1/2
+ar|كيس يحتوي على 4 كرات حمراء و 6 كرات سوداء نسحب 2 كرات في آن واحد ما احتمال الحصول على 2 حمراء|2/15
+fr|on lance un dé 4 fois, probabilité d'obtenir 2 fois le 6|25/216
+ar|نرمي قطعة نقدية 4 مرات ما احتمال الحصول على الوجه مرتين بالضبط|3/8
+fr|calculer l'intensité du courant dans un résistor R=100 ohm soumis à U=12V|0,12 A
+fr|un solide glisse sans frottement sur un plan incliné de 30° calculer son accélération|4,9 m/s²
+fr|calculer la concentration molaire d'une solution contenant 5,85 g de NaCl dans 500 mL, M = 58,5 g/mol|0,2 mol/L
+fr|chute libre sans vitesse initiale, calculer la vitesse après t = 3 s|29,4 m/s
+fr|Calculer le reste de 3^2026 dans la division par 7|≡ 4 [7]
+fr|À la demi-équivalence le pH vaut 4,8. Trouver le pKa du couple.|pKa ≈ 4,8
+ar|عند نصف التكافؤ pH = 4,2 أوجد pKa|4,2
+fr|Un acide faible de concentration Ca = 0,01 mol/L a un pKa = 4,8. Calculer le pH.|pH ≈ 3,4
+fr|Calculer Ka sachant que pKa = 4,75|1,78×10⁻⁵
+fr|On dilue 10 mL d'une solution de concentration 0,5 mol/L pour obtenir 250 mL. Quelle est la nouvelle concentration ?|0,02 mol/L
+fr|Quel volume de solution mère à 1 mol/L faut-il prélever pour préparer 100 mL de solution diluée à 0,05 mol/L ?|0,005 L
+ar|نخفف 20 mL من محلول تركيزه 0,2 mol/L لنحصل على 200 mL. احسب التركيز الجديد|0,02
