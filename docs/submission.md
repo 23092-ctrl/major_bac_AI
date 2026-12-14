@@ -87,7 +87,7 @@ Two parts with clear roles: **a small model understands, an exact engine compute
 
 ## Results
 
-- 41 MB APK (32-bit phones) or 52 MB (64-bit), model, lessons, text and handwriting recognition
+- 42 MB APK (32-bit phones) or 54 MB (64-bit), model, lessons, text and handwriting recognition
   and PDF reader included; 88–98 MB of memory on an Android emulator limited to 2 GB, in airplane mode.
 - Understanding maths questions: 97.5% correct and no wrong ✓ on 800 phrasings never seen in
   training (through the whole app, judged on the answer), 96/96 on questions written like students and 69/69 on real questions. The model alone
@@ -104,6 +104,8 @@ Two parts with clear roles: **a small model understands, an exact engine compute
   95%, 88% (sloppy student style) and 95% correct with no wrong ✓, the rest refused; a fifth
   set (50 questions, maths and physics, 3 languages) found 4% wrong ✓ again, now fixed. The 12
   questions that once fooled the app are checked before every build (`training/must_refuse.txt`).
+## Challenges we ran into
+
 - **Hassaniya.** We wanted the app in the language students speak at home. No dataset exists,
   and a strong AI model's attempt was judged wrong by a native speaker. Instead of shipping
   plausible-looking mistakes, we built a way for speakers to write it themselves.
@@ -130,9 +132,11 @@ more than sounding fluent.
 
 ## What's next
 
-- Testing with students in Nouakchott, on real low-end phones.
+- Testing with students in Nouakchott, on real low-end phones (so far: one real phone and the
+  Android emulator).
 - Hassaniya, the language most Mauritanian students actually speak: collecting the first
   contributions in schools. It is low-resource (written very little, no public corpus, and
   even large AI models get it wrong), so the community translation is the only honest way.
-- The literary series (LM, LO, with maths and sciences in Arabic for LO) and the other subjects.
-- Video lessons, and recognising handwriting and Arabic text in photos.
+- Arabic text in photos (photo recognition reads Latin script today), and proofs
+  ("montrer que…"), which the tutor does not handle yet.
+- Fuller lessons for the text subjects, and a signed release on the Play Store.
