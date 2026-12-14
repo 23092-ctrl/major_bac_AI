@@ -14,7 +14,7 @@ class MathText extends StatelessWidget {
     final table = text.contains('│');
     final base = style ?? Theme.of(context).textTheme.bodyLarge!;
     // Each text in its own direction: a French question stays left to right in the Arabic UI.
-    final t = Text(text, textDirection: table ? null : textDir(text), style: table ? base.copyWith(fontFamily: 'monospace', height: 1.35, fontSize: (base.fontSize ?? 14) * 0.82) : base);
+    final t = Text(table ? text : isolateMath(text), textDirection: table ? null : textDir(text), style: table ? base.copyWith(fontFamily: 'monospace', height: 1.35, fontSize: (base.fontSize ?? 14) * 0.82) : base);
     if (!table) return t;
     return Directionality(
       textDirection: TextDirection.ltr,

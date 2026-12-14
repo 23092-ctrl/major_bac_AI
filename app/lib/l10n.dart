@@ -218,6 +218,9 @@ String questionLang(String q, String fallback) {
 String isolateMath(String s) {
   final arabic = RegExp(r'[؀-ۿݐ-ݿ]');
   if (!arabic.hasMatch(s)) return s;
+  // The engine isolates its formulas already, with ": " or "»" inside; redo it here, where
+  // prose punctuation is kept out and short formulas do not break.
+  s = s.replaceAll(RegExp('[\u2066-\u2069]'), '');
   final out = StringBuffer();
   final run = StringBuffer();
   void flush() {

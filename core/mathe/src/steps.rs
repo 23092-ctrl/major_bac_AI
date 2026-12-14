@@ -106,10 +106,12 @@ pub(crate) fn isolate_math(s: &str) -> String {
     let mut out = String::with_capacity(s.len() + 16);
     let mut run = String::new();
     let flush = |run: &mut String, out: &mut String| {
-        let core = run.trim();
+        // Prose punctuation at the edges ("«…» : T0 = …") stays in the Arabic flow.
+        let prose = |c: char| c.is_whitespace() || "«»:،؛.,!".contains(c);
+        let core = run.trim_matches(prose);
         if core.chars().any(|c| c.is_ascii_alphanumeric() || "=+-*/^√∞πℝℂ'(){}[]|≡".contains(c)) {
-            let lead = &run[..run.len() - run.trim_start().len()];
-            let tail = &run[run.trim_end().len()..];
+            let lead = &run[..run.len() - run.trim_start_matches(prose).len()];
+            let tail = &run[run.trim_end_matches(prose).len()..];
             out.push_str(lead);
             out.push('\u{2066}');
             out.push_str(core);

@@ -83,7 +83,7 @@ fn steps_follow_the_method() {
     let w = derive("x^2 ln x", Lang::Ar).unwrap();
     // Formulas are wrapped in Unicode isolates (LRI … PDI) inside Arabic sentences.
     assert_eq!(w.question.replace(['\u{2066}', '\u{2069}'], ""), "احسب مشتقة الدالة f(x) = x^2·ln(x).");
-    assert!(w.question.contains("\u{2066}f(x) = x^2·ln(x).\u{2069}"));
+    assert!(w.question.contains("\u{2066}f(x) = x^2·ln(x)\u{2069}."));
     assert_eq!(w.steps.len(), 1);
     assert!(w.steps[0].contains("جداء"));
 }
