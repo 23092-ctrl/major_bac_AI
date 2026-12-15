@@ -7,7 +7,7 @@
 - **Track prizes to opt in:** Best AI in Education Project, Best Accessible Education Project
 - **Ryze Submission ID:** RYZE-JNQVGP
 - **Repository:** https://github.com/23092-ctrl/major_bac_AI
-- **Video:** https://youtu.be/707umEBpTjw
+- **Video:** https://youtu.be/eEVI5XB-0vk
 - **Built with:** rust, flutter, dart, pytorch, google-colab, android, ffi
 
 ---
